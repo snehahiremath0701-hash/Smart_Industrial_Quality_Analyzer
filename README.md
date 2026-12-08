@@ -1,0 +1,1 @@
+# Smart_Industrial_Quality_Analyzer
